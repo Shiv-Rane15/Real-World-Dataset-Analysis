@@ -1,0 +1,12 @@
+IRIS DATASET ANALYSIS SUMMARY
+Total Records: 147
+Total Species: 3
+Missing Values: 0
+Duplicate Records: 0
+
+Average Measurements:
+                 Sepal_Length  Sepal_Width  Petal_Length  Petal_Width
+Species                                                              
+Iris-setosa          5.010417     3.431250      1.462500     0.250000
+Iris-versicolor      5.936000     2.770000      4.260000     1.326000
+Iris-virginica       6.604082     2.979592      5.561224     2.028571
